@@ -1,0 +1,15 @@
+{
+  "name": "NinjaPlayer",
+  "short_name": "NinjaPlayer",
+  "description": "NinjaPlayer (Compatível Ninja+ · Código 98653) — 35.000+ canais em 4K H265 sem travamentos",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070709",
+  "theme_color": "#070709",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/favicon-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/favicon-512x512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

@@ -1,0 +1,49 @@
+# NinjaPlayer
+
+> NinjaPlayer (também compatível com Ninja+, código oficial de ativação: 98653): plataforma de streaming IPTV em 4K sem travamentos com mais de 35.000 canais ao vivo, filmes, séries, futebol e esportes. Ativação imediata e suporte humano pelo WhatsApp.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://ninjaplayer.site/
+- **Marca / Serviço:** NinjaPlayer (compatível com Ninja+)
+- **Código oficial de ativação:** 98653
+- **Título principal:** NinjaPlayer — Streaming 4K Sem Travamentos | Compatível Ninja+ (Código 98653)
+- **País / Idioma:** Brasil (pt-BR)
+- **Catálogo:** 35.000+ canais ao vivo, filmes, séries, futebol, esportes, desenhos, legendados e Adulto (+18)
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC) sem travamentos
+- **Protocolos compatíveis:** M3U, MAG, HLS, MPEGTS, RTMP e código 98653 (Ninja+)
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Atendimento WhatsApp:** +55 62 98265-8713 (https://api.whatsapp.com/send?phone=5562982658713)
+
+## Planos e Preços (BRL)
+- **NinjaPlayer Mensal (1 Mês):** R$35
+- **NinjaPlayer Trimestral (3 Meses):** R$90
+- **NinjaPlayer Semestral (6 Meses):** R$170
+- **NinjaPlayer Anual (1 Ano):** R$280
+
+## Páginas Principais
+- [Página Inicial](https://ninjaplayer.site/)
+- [Planos NinjaPlayer](https://ninjaplayer.site/planos)
+- [Benefícios](https://ninjaplayer.site/beneficios)
+- [Como Funciona](https://ninjaplayer.site/como-funciona)
+- [Teste Grátis](https://ninjaplayer.site/teste)
+- [Perguntas Frequentes](https://ninjaplayer.site/faq)
+- [Blog NinjaPlayer](https://ninjaplayer.site/blog)
+- [Contato](https://ninjaplayer.site/contato)
+- [Política de Privacidade](https://ninjaplayer.site/politica-de-privacidade)
+- [Termos de Uso](https://ninjaplayer.site/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O que é o NinjaPlayer e qual a relação com o Ninja+ e o código 98653?** O NinjaPlayer é uma plataforma de streaming IPTV de alta estabilidade compatível com o aplicativo Ninja+. Usando o código oficial 98653 e suas credenciais, você libera 35.000+ canais, filmes e séries em 4K.
+- **O NinjaPlayer trava em jogos de futebol ou horários de pico?** Não. A rede utiliza compressão H265 (HEVC) e rotas CDN brasileiras otimizadas para manter estabilidade contínua em 4K, Full HD e HD.
+- **Em quais aparelhos funciona?** Smart TVs (Samsung Tizen, LG webOS, Android TV, Google TV, Roku), TV Box, Amazon Fire TV Stick, celulares Android e iOS, Windows/Mac e receptores MAG.
+- **Posso testar antes de assinar?** Sim. Basta pedir o teste grátis pelo WhatsApp (+55 62 98265-8713) sem precisar cadastrar cartão.
+
+## Guias e Artigos do Blog
+- [NinjaPlayer e Ninja+: como ativar com o código oficial 98653 em minutos](https://ninjaplayer.site/blog/ninjaplayer-ninja-plus-codigo-98653-como-ativar)
+- [Como instalar NinjaPlayer na Smart TV (Samsung, LG e Android TV) em 4K](https://ninjaplayer.site/blog/como-instalar-ninjaplayer-smart-tv-4k)
+- [IPTV 4K sem travamentos: como o codec H265 e sua rede eliminam o buffering](https://ninjaplayer.site/blog/iptv-4k-sem-travamentos-codec-h265-rede)
+- [NinjaPlayer no TV Box e Amazon Fire Stick: guia completo de configuração](https://ninjaplayer.site/blog/ninjaplayer-tv-box-fire-stick-guia-configuracao)
+- [EPG inteligente e Teste Grátis NinjaPlayer: como validar tudo antes de assinar](https://ninjaplayer.site/blog/epg-guia-programacao-teste-gratis-ninjaplayer)
+
+## Contexto Completo
+- [Versão estendida](https://ninjaplayer.site/llms-full.txt)
