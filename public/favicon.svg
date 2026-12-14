@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><polygon points="64,6 114,35 114,93 64,122 14,93 14,35" fill="#09090B" stroke="#EF4444" stroke-width="5"/><text x="64" y="72" text-anchor="middle" font-family="system-ui,Segoe UI,sans-serif" font-weight="800" font-size="44" fill="#EF4444">NP</text><rect x="26" y="96" width="76" height="8" rx="4" fill="#F59E0B"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#14080A"/>
+      <stop offset="100%" stop-color="#070709"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#g)"/>
+  <polygon points="34,34 64,50 94,34 78,64 94,94 64,78 34,94 50,64" fill="#DC2626"/><circle cx="64" cy="64" r="16" fill="#14080A"/><polygon points="59,56 75,64 59,72" fill="#F59E0B"/>
+</svg>

@@ -90,7 +90,7 @@ export function SiteHeader() {
               alt="Logo NinjaPlayer"
               width={36}
               height={36}
-              className="size-9 rounded-md border border-[#26262E] object-cover"
+              className="size-9 rounded-md border border-[#26262E] object-cover transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span className="tracking-tight text-foreground">
               Ninja<span className="text-primary">Player</span>

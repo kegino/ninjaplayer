@@ -17,7 +17,7 @@ export function SiteFooter() {
               height={36}
               loading="lazy"
               decoding="async"
-              className="size-9 rounded-md border border-[#26262E] object-cover"
+              className="size-9 rounded-md border border-[#26262E] object-cover transition-transform duration-200 hover:scale-105 drop-shadow-sm"
             />
             <span>
               Ninja<span className="text-primary">Player</span>

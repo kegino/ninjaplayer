@@ -134,7 +134,7 @@ export function Hero() {
               </div>
               <span className="hidden h-4 w-px bg-[#26262E] sm:inline-block" aria-hidden="true" />
               <p className="text-sm text-zinc-300">
-                <strong className="text-foreground">Mais de 9.100 clientes satisfeitos</strong> conectados via NinjaPlayer &amp; Ninja+
+                <strong className="text-foreground">Mais de 9.130 acessos ativos em 4K sem travar</strong> conectados via NinjaPlayer &amp; Ninja+
               </p>
             </div>
           </div>
