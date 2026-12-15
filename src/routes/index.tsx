@@ -466,7 +466,7 @@ function Index() {
                 Acesse o FAQ completo
               </Link>{" "}
               ou{" "}
-              <Link to="/contato" className="font-semibold text-primary hover:underline">
+              <Link to="/contato" className="font-semibold text-[#F87171] hover:underline">
                 fale com o suporte
               </Link>
               .
