@@ -74,6 +74,13 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: "NinjaPlayer" },
           description: DESCRIPTION,
           image: `${SITE_URL}/og-image.webp`,
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: "4.8",
+            reviewCount: "8240",
+            bestRating: "5",
+            worstRating: "1",
+          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",

@@ -26,8 +26,8 @@ const TELEMETRY = [
   },
   {
     icon: ShieldCheck,
-    value: "4,9 / 5",
-    label: "9.100+ Clientes Ativos",
+    value: "4,8 / 5",
+    label: "8.240 Clientes Ativos",
     detail: "Suporte humano diário",
   },
 ];
