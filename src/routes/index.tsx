@@ -13,8 +13,8 @@ import {
   Smartphone,
   Trophy,
   Tv,
-  Zap,
-} from "lucide-react";
+  Zap
+        } from "lucide-react";
 import { canonicalUrl, pageMeta, SITE_CODE, SITE_URL } from "@/lib/seo";
 import { Hero } from "@/components/Hero";
 import { SectionHeading } from "@/components/SectionHeading";
@@ -34,18 +34,18 @@ const STEPS = [
   {
     n: "01",
     title: "Solicite seu Teste ou Plano",
-    desc: "Escolha entre Mensal (R$35), Trimestral (R$90), Semestral (R$170) ou Anual (R$280), ou peça o teste grátis pelo WhatsApp.",
-  },
+    desc: "Escolha entre Mensal (R$35), Trimestral (R$90), Semestral (R$170) ou Anual (R$280), ou peça o teste grátis pelo WhatsApp."
+        },
   {
     n: "02",
     title: `Use o Código Oficial ${SITE_CODE}`,
-    desc: `Instale o app Ninja+ ou player compatível (M3U, MAG, HLS, MPEGTS, RTMP) e insira o código ${SITE_CODE} com suas credenciais.`,
-  },
+    desc: `Instale o app Ninja+ ou player compatível (M3U, MAG, HLS, MPEGTS, RTMP) e insira o código ${SITE_CODE} com suas credenciais.`
+        },
   {
     n: "03",
     title: "Assista 35.000+ Canais em 4K",
-    desc: "Carregamento imediato com tecnologia H265, EPG atualizado, esportes ao vivo e suporte humano diário no WhatsApp.",
-  },
+    desc: "Carregamento imediato com tecnologia H265, EPG atualizado, esportes ao vivo e suporte humano diário no WhatsApp."
+        },
 ];
 
 const PROTOCOLS = ["H265 (HEVC)", "M3U / M3U8", "MAG Portal", "HLS Adaptativo", "MPEGTS", "RTMP", "EPG XMLTV"];
@@ -56,8 +56,8 @@ export const Route = createFileRoute("/")({
       title: TITLE,
       description: DESCRIPTION,
       path: "/",
-      image: "/og-image.webp",
-    }),
+      image: "/og-image.webp"
+        }),
     links: [
       { rel: "canonical", href: canonicalUrl("/") },
       { rel: "preload", as: "image", href: heroBg, fetchpriority: "high" } as Record<string, string>,
@@ -74,12 +74,6 @@ export const Route = createFileRoute("/")({
           brand: { "@type": "Brand", name: "NinjaPlayer" },
           description: DESCRIPTION,
           image: `${SITE_URL}/og-image.webp`,
-          aggregateRating: {
-            "@type": "AggregateRating",
-            ratingValue: "4.9",
-            bestRating: "5",
-            reviewCount: "9142",
-          },
           offers: {
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
@@ -94,11 +88,11 @@ export const Route = createFileRoute("/")({
               price: p.price.replace(/[^\d]/g, ""),
               priceCurrency: "BRL",
               url: `${SITE_URL}/planos`,
-              availability: "https://schema.org/InStock",
-            })),
-          },
-        }),
-      },
+              availability: "https://schema.org/InStock"
+        }))
+        }
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -107,10 +101,10 @@ export const Route = createFileRoute("/")({
           mainEntity: HOME_FAQ.map((f) => ({
             "@type": "Question",
             name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
+            acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+        })
+        },
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -121,14 +115,14 @@ export const Route = createFileRoute("/")({
             "@type": "ListItem",
             position: i + 1,
             url: `${SITE_URL}/blog/${p.slug}`,
-            name: p.title,
-          })),
+            name: p.title
+        }))
+        })
+        },
+    ]
         }),
-      },
-    ],
-  }),
-  component: Index,
-});
+  component: Index
+        });
 
 function Index() {
   const [copied, setCopied] = useState(false);
@@ -243,23 +237,23 @@ function Index() {
               {
                 icon: Trophy,
                 title: "Futebol e Esportes ao Vivo",
-                desc: "Campeonato Brasileiro, Libertadores, Champions League, UFC, F1, NBA e Pay-Per-View sem quedas na hora do gol.",
-              },
+                desc: "Campeonato Brasileiro, Libertadores, Champions League, UFC, F1, NBA e Pay-Per-View sem quedas na hora do gol."
+        },
               {
                 icon: Film,
                 title: "35.000+ Canais, Filmes & Séries",
-                desc: "Catálogo gigantesco atualizado toda semana com lançamentos dublados, legendados, desenhos e categoria Adulto (+18).",
-              },
+                desc: "Catálogo gigantesco atualizado toda semana com lançamentos dublados, legendados, desenhos e categoria Adulto (+18)."
+        },
               {
                 icon: Cpu,
                 title: "Codec H265 & Multiprotocolo",
-                desc: "Suporte completo a H265, M3U, MAG, HLS, MPEGTS e RTMP para máxima eficiência até em conexões médias.",
-              },
+                desc: "Suporte completo a H265, M3U, MAG, HLS, MPEGTS e RTMP para máxima eficiência até em conexões médias."
+        },
               {
                 icon: Headphones,
                 title: "Suporte Humano Todos os Dias",
-                desc: "Atendimento direto no WhatsApp (+55 62 98265-8713) para instalação, ajustes de buffer e renovação.",
-              },
+                desc: "Atendimento direto no WhatsApp para instalação, ajustes de buffer e renovação."
+        },
             ].map(({ icon: Icon, title, desc }) => (
               <article
                 key={title}

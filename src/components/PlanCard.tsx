@@ -18,6 +18,7 @@ export const PLAN_FEATURES = [
   "35.000+ Canais ao vivo",
   "Filmes e Séries sob demanda",
   "Qualidade 4K, Full HD, HD e SD",
+  "2 telas simultâneas",
   "Futebol, Pay-Per-View e Esportes",
   "Desenhos e programação Kids",
   "Categoria Adulto (+18) com senha",

@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { pageMeta, SITE_URL } from "@/lib/seo";
 import { Breadcrumb } from "@/components/Breadcrumb";
-import { WHATSAPP_DISPLAY } from "@/lib/whatsapp";
 
 const TITLE = "Política de Privacidade — NinjaPlayer";
 const DESCRIPTION =
@@ -70,7 +69,7 @@ function PoliticaPage() {
           <section>
             <h2 className="font-display text-2xl font-bold text-foreground">5. Contato</h2>
             <p className="mt-2">
-              Dúvidas relacionadas à privacidade podem ser enviadas diretamente pelo WhatsApp {WHATSAPP_DISPLAY}.
+              Dúvidas relacionadas à privacidade podem ser enviadas diretamente pelo canal oficial de WhatsApp.
             </p>
           </section>
         </div>

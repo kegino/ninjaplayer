@@ -41,7 +41,7 @@ export const POSTS: BlogPost[] = [
       "Para realizar a ativação pela primeira vez, o fluxo foi simplificado ao máximo. Você solicita o teste grátis ou escolhe um dos planos (Mensal R$35, Trimestral R$90, Semestral R$170 ou Anual R$280) e recebe via WhatsApp suas credenciais pessoais junto com a orientação exata de onde inserir o código 98653.",
       "Diferente de listas genéricas que expiram sem aviso ou sofrem bloqueios de rota durante grandes jogos de futebol, o NinjaPlayer opera com redundância de servidores e protocolos versáteis — incluindo M3U, MAG, HLS, MPEGTS e RTMP. Isso significa que tanto usuários iniciantes quanto quem utiliza players avançados conseguem extrair o máximo desempenho.",
       "Outro ponto essencial é a curadoria do catálogo: além da grade completa de futebol, esportes, desenhos infantis e canais de notícias, o acervo conta com filmes e séries dublados e legendados atualizados semanalmente, além de categoria Adulto (+18) protegida por bloqueio parental configurável no próprio aparelho.",
-      "Se você ainda está em dúvida, a recomendação técnica é sempre começar pelo teste grátis pelo WhatsApp (+55 62 98265-8713). Em menos de cinco minutos você valida o carregamento do código 98653 na sua tela e comprova a resposta imediata da troca de canais antes de qualquer pagamento.",
+      "Se você ainda está em dúvida, a recomendação técnica é sempre começar pelo teste grátis pelo WhatsApp. Em menos de cinco minutos você valida o carregamento do código 98653 na sua tela e comprova a resposta imediata da troca de canais antes de qualquer pagamento.",
     ],
     faq: [
       {
@@ -165,7 +165,7 @@ export const POSTS: BlogPost[] = [
       "Antes de assumir qualquer compromisso financeiro, incentivamos todos os novos clientes a utilizarem o Teste Grátis do NinjaPlayer. Esse período de validação libera o catálogo completo com o código oficial 98653 para que você avalie a qualidade real na sua própria internet e aparelho.",
       "Durante o teste grátis, recomendamos conferir três pontos práticos: primeiro, zapeie entre canais em 4K e Full HD para medir a velocidade de abertura; segundo, teste um filme ou série legendada para verificar a sincronia de áudio e legenda; terceiro, navegue pelo EPG no seu player favorito.",
       "Aprovou o desempenho? A contratação é transparente e sem fidelidade forçada. Você escolhe entre Mensal (R$35), Trimestral (R$90), Semestral (R$170) ou Anual (R$280) através do link oficial de checkout com Pix, cartão ou boleto.",
-      "Depois da ativação, nossa equipe segue disponível diariamente no WhatsApp (+55 62 98265-8713) para ajudar você a configurar favoritos, bloquear categorias e renovar seu acesso sempre que precisar.",
+      "Depois da ativação, nossa equipe segue disponível diariamente no WhatsApp para ajudar você a configurar favoritos, bloquear categorias e renovar seu acesso sempre que precisar.",
     ],
     faq: [
       {

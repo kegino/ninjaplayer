@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { SITE_CODE } from "@/lib/seo";
-import { CHECKOUT_URL, WHATSAPP_DISPLAY } from "@/lib/whatsapp";
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 
 export function SiteFooter() {
   const year = new Date().getFullYear();
@@ -27,7 +27,7 @@ export function SiteFooter() {
             </span>
           </div>
           <p className="mt-4 max-w-md text-sm text-muted-foreground leading-relaxed">
-            NinjaPlayer entrega mais de 35.000 canais, filmes, séries e esportes em 4K com tecnologia H265 sem travamentos, compatibilidade total com Ninja+ (código oficial {SITE_CODE}) e suporte humano diário no WhatsApp ({WHATSAPP_DISPLAY}).
+            NinjaPlayer entrega mais de 35.000 canais, filmes, séries e esportes em 4K com tecnologia H265 sem travamentos, compatibilidade total com Ninja+ (código oficial {SITE_CODE}) e suporte humano diário no WhatsApp.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <WhatsAppButton keyword="NinjaPlayer" label="Fazer Teste" variant="whatsapp" size="sm" />

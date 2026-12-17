@@ -4,11 +4,11 @@ import { pageMeta, SITE_CODE, SITE_URL } from "@/lib/seo";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import { CHECKOUT_URL, WHATSAPP_DISPLAY, WHATSAPP_PHONE } from "@/lib/whatsapp";
+import { CHECKOUT_URL, WHATSAPP_PHONE } from "@/lib/whatsapp";
 
 const TITLE = "Contato NinjaPlayer — Suporte Humano e Ativação via WhatsApp";
 const DESCRIPTION =
-  "Fale com a equipe NinjaPlayer pelo WhatsApp (+55 62 98265-8713) para solicitar teste grátis, ativar o código 98653, renovar planos ou tirar dúvidas técnicas.";
+  "Fale com a equipe NinjaPlayer pelo WhatsApp para solicitar teste grátis, ativar o código 98653, renovar planos ou tirar dúvidas técnicas.";
 
 export const Route = createFileRoute("/contato")({
   head: () => ({
@@ -108,7 +108,7 @@ function ContatoPage() {
             Canal Oficial · Atendimento Diário
           </p>
           <p className="mt-2 font-display text-2xl font-bold sm:text-3xl">
-            WhatsApp: {WHATSAPP_DISPLAY}
+            Atendimento oficial direto pelo botão do WhatsApp
           </p>
           <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
             <WhatsAppButton keyword="NinjaPlayer" label="Fazer Teste" variant="whatsapp" />

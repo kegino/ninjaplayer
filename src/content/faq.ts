@@ -26,7 +26,7 @@ export const HOME_FAQ: FaqItem[] = [
   },
   {
     q: "Como funciona o suporte técnico após a assinatura?",
-    a: "Nosso atendimento é 100% humano pelo WhatsApp (+55 62 98265-8713), todos os dias. Ajudamos na instalação do app Ninja+, configuração do código 98653, inserção da lista M3U, ajustes de rede e renovação sem perder seus favoritos.",
+    a: "Nosso atendimento é 100% humano pelo WhatsApp, todos os dias. Ajudamos na instalação do app Ninja+, configuração do código 98653, inserção da lista M3U, ajustes de rede e renovação sem perder seus favoritos.",
   },
 ];
 
