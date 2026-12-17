@@ -40,7 +40,7 @@ export const PLANS: Plan[] = [
   {
     id: "trimestral",
     name: "Trimestral",
-    price: "R$90",
+    price: "R$100",
     period: "3 Meses de acesso completo",
     monthlyEq: "Equivale a R$30,00 / mês",
     keyword: "Plano Trimestral NinjaPlayer",
@@ -56,9 +56,9 @@ export const PLANS: Plan[] = [
   {
     id: "anual",
     name: "Anual",
-    price: "R$280",
+    price: "R$300",
     period: "1 Ano (12 Meses) completo",
-    monthlyEq: "Equivale a R$23,33 / mês",
+    monthlyEq: "Equivale a R$25,00 / mês",
     keyword: "Plano Anual NinjaPlayer",
     featured: true,
     badge: "Melhor Custo-Benefício",

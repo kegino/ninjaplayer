@@ -22,7 +22,7 @@ export const HOME_FAQ: FaqItem[] = [
   },
   {
     q: "Quais são os planos e formas de pagamento do NinjaPlayer?",
-    a: "Oferecemos 4 planos com o mesmo catálogo completo de 35.000+ canais: Mensal (R$35), Trimestral (R$90), Semestral (R$170) e Anual (R$280). O pagamento é processado com segurança via Pix, cartão de crédito ou boleto pelo link oficial de assinatura.",
+    a: "Oferecemos 4 planos com o mesmo catálogo completo de 35.000+ canais: Mensal (R$35), Trimestral (R$100), Semestral (R$170) e Anual (R$300). O pagamento é processado com segurança via Pix, cartão de crédito ou boleto pelo link oficial de assinatura.",
   },
   {
     q: "Como funciona o suporte técnico após a assinatura?",
@@ -42,7 +42,7 @@ export const FULL_FAQ: FaqItem[] = [
   },
   {
     q: "Quantas telas posso conectar simultaneamente?",
-    a: "Cada assinatura padrão libera 1 acesso simultâneo por vez (você pode instalar em vários aparelhos e usar um de cada vez). Precisa de telas simultâneas para a família? Solicite pontos extras pelo WhatsApp.",
+    a: "Todos os planos incluem 2 telas simultâneas na assinatura padrão, para você assistir na Smart TV e no celular ou em dois cômodos ao mesmo tempo. Precisa de mais telas? Solicite pontos extras pelo WhatsApp.",
   },
   {
     q: "Como faço para renovar meu plano NinjaPlayer sem perder a lista?",

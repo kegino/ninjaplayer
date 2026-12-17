@@ -34,7 +34,7 @@ const STEPS = [
   {
     n: "01",
     title: "Solicite seu Teste ou Plano",
-    desc: "Escolha entre Mensal (R$35), Trimestral (R$90), Semestral (R$170) ou Anual (R$280), ou peça o teste grátis pelo WhatsApp."
+    desc: "Escolha entre Mensal (R$35), Trimestral (R$100), Semestral (R$170) ou Anual (R$300), ou peça o teste grátis pelo WhatsApp."
         },
   {
     n: "02",
@@ -78,7 +78,7 @@ export const Route = createFileRoute("/")({
             "@type": "AggregateOffer",
             priceCurrency: "BRL",
             lowPrice: "35",
-            highPrice: "280",
+            highPrice: "300",
             offerCount: PLANS.length,
             url: `${SITE_URL}/planos`,
             availability: "https://schema.org/InStock",

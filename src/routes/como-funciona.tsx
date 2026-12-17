@@ -13,7 +13,7 @@ const STEPS = [
   {
     n: "01",
     t: "Escolha seu plano ou peça um teste",
-    d: "Selecione Mensal (R$35), Trimestral (R$90), Semestral (R$170) ou Anual (R$280), ou solicite o teste grátis pelo WhatsApp.",
+    d: "Selecione Mensal (R$35), Trimestral (R$100), Semestral (R$170) ou Anual (R$300), ou solicite o teste grátis pelo WhatsApp.",
   },
   {
     n: "02",

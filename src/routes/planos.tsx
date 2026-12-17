@@ -6,9 +6,9 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { CHECKOUT_URL } from "@/lib/whatsapp";
 
-const TITLE = "Planos NinjaPlayer — Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280";
+const TITLE = "Planos NinjaPlayer — Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300";
 const DESCRIPTION =
-  "Confira os planos oficiais do NinjaPlayer (compatível Ninja+ código 98653): Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. 35.000+ canais em 4K H265.";
+  "Confira os planos oficiais do NinjaPlayer (compatível Ninja+ código 98653): Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. 35.000+ canais em 4K H265.";
 
 export const Route = createFileRoute("/planos")({
   head: () => ({

@@ -126,15 +126,8 @@ export function Hero() {
 
             {/* Social Proof Strip */}
             <div className="mt-8 flex flex-wrap items-center gap-4 border-t border-[#26262E] pt-6">
-              <div className="flex items-center gap-1" aria-label="Avaliação 4,9 de 5 estrelas">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} className="size-4.5 fill-accent text-accent" aria-hidden="true" />
-                ))}
-                <span className="ml-2 font-display text-sm font-bold text-foreground">4,9/5</span>
-              </div>
-              <span className="hidden h-4 w-px bg-[#26262E] sm:inline-block" aria-hidden="true" />
               <p className="text-sm text-zinc-300">
-                <strong className="text-foreground">Mais de 9.130 acessos ativos em 4K sem travar</strong> conectados via NinjaPlayer &amp; Ninja+
+                <strong className="text-foreground">Ativação rápida em 4K sem travar</strong> conectada via NinjaPlayer &amp; Ninja+
               </p>
             </div>
           </div>
